@@ -1,0 +1,1 @@
+Since you have clone the ECommerceApp repository and install the dependencies. First of all, you'll need to install 
