@@ -39,4 +39,4 @@ Now, add the ­Djava.library.path variable in Eclipse and set its value with the
 
 Example:
 
-``­Djava.library.path=.:/home/user/R/x86_64­pc­linux­gnu­library/2.15/rJava/jri/``
+``­-Djava.library.path=.:/home/user/R/x86_64­pc­linux­gnu­library/2.15/rJava/jri/``
