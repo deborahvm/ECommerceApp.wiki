@@ -40,7 +40,7 @@ Now, add the ­Djava.library.path variable in Eclipse and set its value with the
 
 [Windows] Example:
 
-­``-Djava.library.path=<pasta_do_jri>\{x64 or i386}``
+­``-Djava.library.path=<jri_folder>\{x64 or i386}``
 
 [Linux] Example:
 
